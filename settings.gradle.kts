@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "StoryBook"
 include(":app")
+include(":uikit")
